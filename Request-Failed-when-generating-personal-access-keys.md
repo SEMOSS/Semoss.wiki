@@ -1,5 +1,5 @@
 # Issue 
--  In the My Profile page of AI Core, when clicking "+ New Key", entering a name, and clicking "Generate", a new key is not created, and a popup appears with "Request failed with status code 401". 
+-  In the My Profile page of AI Core/CFG AI, when clicking "+ New Key", entering a name, and clicking "Generate", a new key is not created, and a popup appears with "Request failed with status code 401". 
 
 # Solution 
 - Navigate to C:\workspace\Semoss and open "social.properties".  Add the following line: 
